@@ -1,0 +1,99 @@
+    style>
+        body {
+            background-color: #0d0d0d;
+            color: #ffffff;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            background-color: #f2f2f2;
+            justify-content: center;
+            border-bottom: 2px solid #d4af37;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-item {
+            padding: 15px 25px;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.8rem;
+            border-right: 1px solid #ccc;
+        }
+        header {
+            padding: 50px 20px;
+        }
+        .circulo-logo {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 15px;
+            border: 4px solid #ffffff;
+            border-radius: 50%;
+            overflow: hidden; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #000;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+        .circulo-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        h1 {
+            color: #ffffff;
+            letter-spacing: 5px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+        .servicios-container {
+            max-width: 850px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        .card {
+            display: flex;
+            background-color: #ffffff;
+            color: #000000;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            overflow: hidden;
+            text-align: left;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.02);
+        }
+        .card img {
+            width: 160px;
+            height: 130px;
+            object-fit: cover;
+        }
+        .card-body {
+            padding: 20px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .card-body h3 {
+            margin: 0;
+            font-size: 1.4rem;
+            text-transform: uppercase;
+        }
+        .precio {
+            color: #000000;
+            font-weight: bold;
+            font-size: 1.3rem;
+            margin-top: 5px;
+        }
+        footer {
+            padding: 40px;
+            background-color: #000;
+            font-size: 0.9rem;
+            border-top: 1px solid #333;
+        }
